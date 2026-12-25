@@ -2,7 +2,7 @@
 
 An end-to-end data analytics project evaluating **1,000 Flipkart e-commerce orders** (Feb 2024 – Feb 2025) across **Microsoft Excel, MySQL, and Power BI** to track revenue performance, payment preferences, month-over-month growth, and customer rating risk.
 
-![Flipkart Sales Dashboard](images/dashboard_overview.png)
+![Flipkart Sales Dashboard](images/dashboard_overview.png)images
 
 ---
 
